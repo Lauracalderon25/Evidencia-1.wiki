@@ -8,5 +8,3 @@ Welcome to the Evidencia-1 wiki!
 #### •Control de acceso mediante administradores.
 #### •Información almacenada en archivos de texto plano.
 #### Es totalmente portable, lo que quiere decir que se puede ser ejecutado en cualquier sistema operativo que tenga instalado Java.
-## Proyecto
-### •Diagrama de flujo.
